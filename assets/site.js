@@ -441,15 +441,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Imagen institucional", "Institutional image")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("Producción en planta", "In-plant production")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text(
-          "Planta, equipo, retrato corporativo o composición general del grupo.",
-          "Plant, team, corporate portrait or overall group composition."
-        )
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Fabricación en serie de piezas para un proyecto de soporte bancario.", "Series manufacturing of parts for a banking support project.")
       },
       {
         selector: "main > section:nth-of-type(2) .eyebrow",
@@ -689,15 +686,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Proceso, material o planta", "Process, material or plant")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("Proceso productivo", "Production process")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text(
-          "Detalle de producción, superficies, texturas o contexto industrial.",
-          "Production detail, surfaces, textures or industrial context."
-        )
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Trabajo de taller en estructuras y piezas a medida.", "Workshop fabrication of custom structures and parts.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Principios", "Principles") },
       {
@@ -851,15 +845,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Oficina, showroom o punto de atención", "Office, showroom or service point")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("Grupo DP Headquarters", "Grupo DP Headquarters")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text(
-          "Imagen institucional vinculada al contacto del grupo.",
-          "Institutional image linked to the group's contact point."
-        )
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Agustín de Vedia 2180, Tablada, Buenos Aires.", "Agustín de Vedia 2180, Tablada, Buenos Aires.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Buenos Aires", "Buenos Aires") },
       {
@@ -943,15 +934,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
         value: text("Comunicación visual aplicada", "Applied visual communication")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text(
-          "Fachadas, stands, exhibidores, letras corpóreas y piezas institucionales.",
-          "Facades, stands, displays, dimensional lettering and institutional pieces."
-        )
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Cartel corpóreo iluminado, producido en nuestro taller.", "Illuminated dimensional sign, produced in our workshop.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Qué hacemos", "What we do") },
       {
@@ -1027,6 +1015,11 @@ const pageTranslations = {
             "End-to-end management from the first survey to final delivery."
           ]
         )
+      },
+      {
+        selector: "main > section:nth-of-type(3) .capability-link",
+        all: true,
+        value: text(Array(5).fill("Ver trabajos"), Array(5).fill("View work"))
       }
     ]
   },
@@ -1061,12 +1054,17 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Operación internacional", "International operation")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("Servicio integral de comercio exterior", "Comprehensive foreign trade service")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text("Mapa, logística, carga o movimiento de mercaderías.", "Map, logistics, cargo or movement of goods.")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Estados Unidos, China, Portugal, Brasil y España.", "United States, China, Portugal, Brazil and Spain.")
+      },
+      {
+        selector: "main > section:nth-of-type(1) .flag-board__item span",
+        all: true,
+        value: text(["Estados Unidos", "China", "Portugal", "Brasil", "España"], ["United States", "China", "Portugal", "Brazil", "Spain"])
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Qué hacemos", "What we do") },
       {
@@ -1207,15 +1205,12 @@ const pageTranslations = {
       },
       { selector: "main > section:nth-of-type(1) .hero-card .quote", value: text("Envasamos ideas.", "We package ideas.") },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Envase, tapa y producto final", "Container, lid and finished product")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("Envasamos ideas", "We package ideas")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text(
-          "Packshot de sistema de envasado, variantes y exhibición.",
-          "Packshot of the packaging system, variants and display."
-        )
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Latas de PET alimentario para líquidos y sólidos.", "Food-grade PET cans for liquids and solids.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Qué hacemos", "What we do") },
       {
@@ -1354,12 +1349,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(5) .placeholder-media strong",
-        value: text("Producto y exhibición", "Product and display")
+        selector: "main > section:nth-of-type(5) .visual-slot__caption strong",
+        value: text("Food solutions", "Food solutions")
       },
       {
-        selector: "main > section:nth-of-type(5) .placeholder-media span",
-        value: text("Packshot, línea completa o material promocional.", "Packshot, full line or promotional material.")
+        selector: "main > section:nth-of-type(5) .visual-slot__caption span",
+        value: text("Productos propios envasados en nuestras latas de PET.", "Our own products, packed in our PET cans.")
       }
     ]
   },
@@ -1394,12 +1389,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Cajero en funcionamiento", "ATM in operation")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("24 hs, todo el año", "24/7, all year round")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text("Equipo instalado, punto de atención o contexto de uso.", "Installed unit, service point or usage context.")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Red propia de cajeros automáticos extra bancarios.", "Our own network of off-premise ATMs.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Qué hacemos", "What we do") },
       {
@@ -1476,25 +1471,14 @@ const pageTranslations = {
         value: text("Implementaciones y entornos de uso.", "Implementations and use environments.")
       },
       {
-        selector: "main > section:nth-of-type(4) .media-grid strong",
+        selector: "main > section:nth-of-type(4) .media-grid .visual-slot__caption strong",
         all: true,
         value: text(["Cajero Express Tucumán", "Cajero Express Bariloche", "Operación y soporte"], ["Cajero Express Tucumán", "Cajero Express Bariloche", "Operation and support"])
       },
       {
-        selector: "main > section:nth-of-type(4) .media-grid span",
+        selector: "main > section:nth-of-type(4) .media-grid .visual-slot__caption span",
         all: true,
-        value: text(
-          [
-            "Video, imágenes o síntesis del caso.",
-            "Video, imágenes o síntesis del caso.",
-            "Software, monitoreo o escenas de mantenimiento."
-          ],
-          [
-            "Video, imagery or case summary.",
-            "Video, imagery or case summary.",
-            "Software, monitoring or maintenance scenes."
-          ]
-        )
+        value: text(["Caso de implementación.", "Caso de implementación.", "Software, monitoreo y mantenimiento de la red."], ["Implementation case.", "Implementation case.", "Software, monitoring and network maintenance."])
       }
     ]
   },
@@ -1529,12 +1513,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Embarcación o marina", "Boat or marina")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("Productos para embarcaciones", "Products for boats")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text("Exterior, interior o contexto náutico con lenguaje premium.", "Exterior, interior or nautical context with premium language.")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Fabricación y distribución de productos e insumos náuticos.", "Manufacturing and distribution of nautical products and supplies.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Qué hacemos", "What we do") },
       {
@@ -1638,25 +1622,14 @@ const pageTranslations = {
         value: text("Una unidad construida también desde lo visual.", "A unit also built through visual language.")
       },
       {
-        selector: "main > section:nth-of-type(5) .media-grid strong",
+        selector: "main > section:nth-of-type(5) .media-grid .visual-slot__caption strong",
         all: true,
         value: text(["Accesorios a bordo", "Nombres con luz", "Power Nautik"], ["Accessories on board", "Illuminated names", "Power Nautik"])
       },
       {
-        selector: "main > section:nth-of-type(5) .media-grid span",
+        selector: "main > section:nth-of-type(5) .media-grid .visual-slot__caption span",
         all: true,
-        value: text(
-          [
-            "Tableros, estantes, puertas, muebles y portabotellas aplicados.",
-            "Nombres iluminados instalados en embarcaciones.",
-            "Producto, render o video de aplicación en marina."
-          ],
-          [
-            "Panels, shelves, doors, furniture and bottle holders in use.",
-            "Illuminated names installed on boats.",
-            "Product, render or application video in a marina."
-          ]
-        )
+        value: text(["Tableros, estantes, puertas, muebles y portabotellas.", "Nombres iluminados para embarcaciones.", "Torre energética multifunción para marinas."], ["Dashboards, shelves, doors, furniture and bottle holders.", "Illuminated names for boats.", "Multifunction power tower for marinas."])
       }
     ]
   },
@@ -1691,12 +1664,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Torre de carga instalada", "Installed charging tower")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("Torres de carga con locker", "Charging towers with locker")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text("Render, producto en uso o vista técnica del equipo.", "Render, product in use or technical view of the unit.")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Carga para celulares, tablets y otros dispositivos.", "Charging for phones, tablets and other devices.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Qué hacemos", "What we do") },
       {
@@ -1770,25 +1743,14 @@ const pageTranslations = {
         value: text("Escenas de uso y vistas del producto.", "Usage scenes and product views.")
       },
       {
-        selector: "main > section:nth-of-type(4) .media-grid strong",
+        selector: "main > section:nth-of-type(4) .media-grid .visual-slot__caption strong",
         all: true,
-        value: text(["Producto en contexto", "Vista técnica", "Video de producto"], ["Product in context", "Technical view", "Product video"])
+        value: text(["Torres con locker", "Cable 3 en 1", "HUB de 6 salidas"], ["Towers with locker", "3-in-1 cable", "6-outlet HUB"])
       },
       {
-        selector: "main > section:nth-of-type(4) .media-grid span",
+        selector: "main > section:nth-of-type(4) .media-grid .visual-slot__caption span",
         all: true,
-        value: text(
-          [
-            "Feria, lobby, local o espacio institucional.",
-            "Render, frente o lateral del equipo.",
-            "Presentación de uso, beneficios y presencia en el espacio."
-          ],
-          [
-            "Fair, lobby, store or institutional environment.",
-            "Render, front or side view of the unit.",
-            "Presentation of use, benefits and presence within the space."
-          ]
-        )
+        value: text(["Carga segura para celulares, tablets y otros dispositivos.", "Un solo cable para cargar distintos dispositivos.", "Enchufe de pared para cargar varios equipos a la vez."], ["Secure charging for phones, tablets and other devices.", "A single cable to charge different devices.", "Wall outlet to charge several devices at once."])
       }
     ]
   },
@@ -1823,12 +1785,12 @@ const pageTranslations = {
         )
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media strong",
-        value: text("Proyecto o producto DP Home", "DP Home project or product")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
+        value: text("Arquitectura y hogar", "Architecture and home")
       },
       {
-        selector: "main > section:nth-of-type(1) .placeholder-media span",
-        value: text("Obra, ambiente o línea de productos propios.", "Project, interior or own product line.")
+        selector: "main > section:nth-of-type(1) .visual-slot__caption span",
+        value: text("Arquitectura moderna, refacciones y productos propios.", "Modern architecture, renovations and own products.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Qué hacemos", "What we do") },
       {
@@ -1968,19 +1930,19 @@ const capabilityShowcase = [
       text("Señalización", "Signage")
     ],
     images: [
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.42.jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.42 (4).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.42 (3).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.42 (2).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.42 (1).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.41.jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.41 (4).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.41 (2).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.41 (1).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.40 (4).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.40 (3).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.40 (2).jpeg",
-      "imagenes IndustriaDP/Carteleria Institucional/WhatsApp Image 2026-06-04 at 16.26.40 (1).jpeg"
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-01.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-02.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-03.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-04.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-05.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-06.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-07.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-08.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-09.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-10.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-11.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-12.webp",
+      "assets/img/dp-industria-publicitaria/carteleria-institucional-13.webp"
     ]
   },
   {
@@ -1996,19 +1958,19 @@ const capabilityShowcase = [
       text("Campañas", "Campaigns")
     ],
     images: [
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.54 (2).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.53 (3).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.53 (2).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.53 (1).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.52.jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.52 (2).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.55 (2).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.55 (1).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.54.jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.56 (1).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.55.jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.56 (3).jpeg",
-      "imagenes IndustriaDP/Grágica - Plotting/WhatsApp Image 2026-06-09 at 14.09.56.jpeg"
+      "assets/img/dp-industria-publicitaria/grafica-plotting-01.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-02.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-03.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-04.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-05.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-06.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-07.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-08.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-09.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-10.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-11.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-12.webp",
+      "assets/img/dp-industria-publicitaria/grafica-plotting-13.webp"
     ]
   },
   {
@@ -2024,24 +1986,24 @@ const capabilityShowcase = [
       text("Terminaciones", "Finishes")
     ],
     images: [
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.02.jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.02 (2).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.01 (3).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.01 (2).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.01 (1).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.00.jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.00 (2).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.00 (1).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.04 (3).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.04 (2).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.03.jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.03 (3).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.05 (1).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.06 (1).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.05 (2).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.07 (1).jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-23 at 14.49.51.jpeg",
-      "imagenes IndustriaDP/Corte y Grabado laser/WhatsApp Image 2026-06-09 at 16.09.04.jpeg"
+      "assets/img/dp-industria-publicitaria/corte-laser-01.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-02.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-03.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-04.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-05.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-06.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-07.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-08.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-09.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-10.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-11.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-12.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-13.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-14.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-15.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-16.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-17.webp",
+      "assets/img/dp-industria-publicitaria/corte-laser-18.webp"
     ]
   },
   {
@@ -2057,17 +2019,17 @@ const capabilityShowcase = [
       text("Visibilidad", "Visibility")
     ],
     images: [
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.01 (2).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.01 (1).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.01 (3).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.01 (4).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.02 (2).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.01.jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.02 (3).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.03 (1).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.03 (3).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.03 (2).jpeg",
-      "imagenes IndustriaDP/Letras Corpóreas/WhatsApp Image 2026-06-09 at 14.06.03.jpeg"
+      "assets/img/dp-industria-publicitaria/letras-corporeas-01.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-02.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-03.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-04.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-05.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-06.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-07.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-08.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-09.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-10.webp",
+      "assets/img/dp-industria-publicitaria/letras-corporeas-11.webp"
     ]
   },
   {
@@ -2083,13 +2045,13 @@ const capabilityShowcase = [
       text("Montaje", "Setup")
     ],
     images: [
-      "imagenes IndustriaDP/Stands/WhatsApp Image 2026-06-09 at 15.01.42 (2).jpeg",
-      "imagenes IndustriaDP/Stands/WhatsApp Image 2026-06-09 at 15.01.41.jpeg",
-      "imagenes IndustriaDP/Stands/WhatsApp Image 2026-06-09 at 15.01.41 (3).jpeg",
-      "imagenes IndustriaDP/Stands/WhatsApp Image 2026-06-09 at 15.01.43 (1).jpeg",
-      "imagenes IndustriaDP/Stands/WhatsApp Image 2026-06-09 at 15.01.43 (2).jpeg",
-      "imagenes IndustriaDP/Stands/WhatsApp Image 2026-06-09 at 15.01.43 (4).jpeg",
-      "imagenes IndustriaDP/Stands/WhatsApp Image 2026-06-09 at 15.01.43.jpeg"
+      "assets/img/dp-industria-publicitaria/stands-01.webp",
+      "assets/img/dp-industria-publicitaria/stands-02.webp",
+      "assets/img/dp-industria-publicitaria/stands-03.webp",
+      "assets/img/dp-industria-publicitaria/stands-04.webp",
+      "assets/img/dp-industria-publicitaria/stands-05.webp",
+      "assets/img/dp-industria-publicitaria/stands-06.webp",
+      "assets/img/dp-industria-publicitaria/stands-07.webp"
     ]
   },
   {
@@ -2105,12 +2067,12 @@ const capabilityShowcase = [
       text("Desarrollo", "Development")
     ],
     images: [
-      "imagenes IndustriaDP/Diseño - Renders/WhatsApp Image 2026-06-09 at 14.01.32 (2).jpeg",
-      "imagenes IndustriaDP/Diseño - Renders/WhatsApp Image 2026-06-09 at 14.01.32 (1).jpeg",
-      "imagenes IndustriaDP/Diseño - Renders/WhatsApp Image 2026-06-09 at 14.01.32.jpeg",
-      "imagenes IndustriaDP/Diseño - Renders/WhatsApp Image 2026-06-09 at 14.01.33 (1).jpeg",
-      "imagenes IndustriaDP/Diseño - Renders/WhatsApp Image 2026-06-09 at 14.01.33 (2).jpeg",
-      "imagenes IndustriaDP/Diseño - Renders/WhatsApp Image 2026-06-09 at 14.01.33.jpeg"
+      "assets/img/dp-industria-publicitaria/diseno-renders-01.webp",
+      "assets/img/dp-industria-publicitaria/diseno-renders-02.webp",
+      "assets/img/dp-industria-publicitaria/diseno-renders-03.webp",
+      "assets/img/dp-industria-publicitaria/diseno-renders-04.webp",
+      "assets/img/dp-industria-publicitaria/diseno-renders-05.webp",
+      "assets/img/dp-industria-publicitaria/diseno-renders-06.webp"
     ]
   },
   {
@@ -2126,17 +2088,17 @@ const capabilityShowcase = [
       text("Operación", "Operations")
     ],
     images: [
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.17.jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.17 (2).jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.17 (1).jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.16.jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.16 (4).jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.16 (3).jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.16 (2).jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.16 (1).jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.15.jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.15 (2).jpeg",
-      "imagenes IndustriaDP/Proceso Productivo Rapipago/WhatsApp Image 2026-06-09 at 14.00.15 (1).jpeg"
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-01.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-02.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-03.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-04.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-05.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-06.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-07.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-08.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-09.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-10.webp",
+      "assets/img/dp-industria-publicitaria/proceso-rapipago-11.webp"
     ]
   },
   {
@@ -2152,27 +2114,27 @@ const capabilityShowcase = [
       text("Experiencia", "Experience")
     ],
     images: [
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.56.jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.56 (3).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.56 (2).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.56 (1).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.55 (3).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.55 (1).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.54.jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.54 (3).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.52 (3).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.53 (2).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.52 (2).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.53 (1).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.52 (1).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.52.jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.51.jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.51 (2).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.51 (1).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.50 (2).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.50 (3).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.50 (1).jpeg",
-      "imagenes IndustriaDP/Decoración Comercial/WhatsApp Image 2026-06-09 at 15.00.49.jpeg"
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-01.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-02.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-03.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-04.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-05.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-06.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-07.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-08.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-09.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-10.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-11.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-12.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-13.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-14.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-15.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-16.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-17.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-18.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-19.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-20.webp",
+      "assets/img/dp-industria-publicitaria/decoracion-comercial-21.webp"
     ]
   }
 ];
