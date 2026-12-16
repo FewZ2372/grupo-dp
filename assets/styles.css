@@ -1175,6 +1175,10 @@ p {
   pointer-events: none;
 }
 
+.visual-slot.visual-slot--photo {
+  --slot-ink: #ffffff;
+}
+
 /* Brand treatment */
 .visual-slot--brand::before {
   content: "";

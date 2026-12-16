@@ -442,11 +442,11 @@ const pageTranslations = {
       },
       {
         selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
-        value: text("Producción en planta", "In-plant production")
+        value: text("Nuestra flota", "Our fleet")
       },
       {
         selector: "main > section:nth-of-type(1) .visual-slot__caption span",
-        value: text("Fabricación en serie de piezas para un proyecto de soporte bancario.", "Series manufacturing of parts for a banking support project.")
+        value: text("Vehículos propios para logística, instalación y servicio técnico.", "Our own vehicles for logistics, installation and technical service.")
       },
       {
         selector: "main > section:nth-of-type(2) .eyebrow",
@@ -687,11 +687,11 @@ const pageTranslations = {
       },
       {
         selector: "main > section:nth-of-type(1) .visual-slot__caption strong",
-        value: text("Proceso productivo", "Production process")
+        value: text("Nuestros espacios", "Our spaces")
       },
       {
         selector: "main > section:nth-of-type(1) .visual-slot__caption span",
-        value: text("Trabajo de taller en estructuras y piezas a medida.", "Workshop fabrication of custom structures and parts.")
+        value: text("Oficinas con luz natural, madera y vegetación.", "Offices with natural light, wood and greenery.")
       },
       { selector: "main > section:nth-of-type(2) .eyebrow", value: text("Principios", "Principles") },
       {
@@ -1473,12 +1473,12 @@ const pageTranslations = {
       {
         selector: "main > section:nth-of-type(4) .media-grid .visual-slot__caption strong",
         all: true,
-        value: text(["Cajero Express Tucumán", "Cajero Express Bariloche", "Operación y soporte"], ["Cajero Express Tucumán", "Cajero Express Bariloche", "Operation and support"])
+        value: text(["Estaciones de servicio", "Atención 24 hs", "Operación y soporte"], ["Service stations", "24/7 service", "Operation and support"])
       },
       {
         selector: "main > section:nth-of-type(4) .media-grid .visual-slot__caption span",
         all: true,
-        value: text(["Caso de implementación.", "Caso de implementación.", "Software, monitoreo y mantenimiento de la red."], ["Implementation case.", "Implementation case.", "Software, monitoring and network maintenance."])
+        value: text(["Cajeros instalados en estaciones de todo el país.", "Extracciones y operaciones todos los días del año.", "Software, monitoreo y mantenimiento de la red."], ["ATMs installed at service stations across the country.", "Withdrawals and transactions every day of the year.", "Software, monitoring and network maintenance."])
       }
     ]
   },
@@ -1857,6 +1857,21 @@ const pageTranslations = {
             "Multipurpose utility carts for different rooms."
           ]
         )
+      },
+      { selector: "main > section:nth-of-type(4) .eyebrow", value: text("Obras", "Projects") },
+      { selector: "main > section:nth-of-type(4) h2", value: text("Proyectos terminados.", "Completed projects.") },
+      {
+        selector: "main > section:nth-of-type(4) .media-grid .visual-slot__caption strong",
+        all: true,
+        value: text(["Departamentos", "Espacios comerciales", "Baños"], ["Apartments", "Commercial spaces", "Bathrooms"])
+      },
+      {
+        selector: "main > section:nth-of-type(4) .media-grid .visual-slot__caption span",
+        all: true,
+        value: text(
+          ["Obra nueva con terminaciones completas.", "Revestimientos, iluminación y diseño interior.", "Refacciones con revestimientos y terminaciones a medida."],
+          ["New build with complete finishes.", "Cladding, lighting and interior design.", "Renovations with custom cladding and finishes."]
+        )
       }
     ]
   }
@@ -2135,6 +2150,59 @@ const capabilityShowcase = [
       "assets/img/dp-industria-publicitaria/decoracion-comercial-19.webp",
       "assets/img/dp-industria-publicitaria/decoracion-comercial-20.webp",
       "assets/img/dp-industria-publicitaria/decoracion-comercial-21.webp"
+    ]
+  },
+  {
+    slug: "totems-obras",
+    title: text("Tótems y obras", "Totems and building works"),
+    description: text(
+      "Tótems, pilones y fachadas fabricados e instalados por nuestro equipo, de la estructura a la terminación.",
+      "Totems, pylons and facades built and installed by our team, from structure to finish."
+    ),
+    meta: [
+      text("Tótems", "Totems"),
+      text("Fachadas", "Facades"),
+      text("Instalación", "Installation")
+    ],
+    images: [
+      "assets/img/dp-industria-publicitaria/totems-obras-01.webp",
+      "assets/img/dp-industria-publicitaria/totems-obras-02.webp",
+      "assets/img/dp-industria-publicitaria/totems-obras-03.webp"
+    ]
+  },
+  {
+    slug: "soporte-bancario",
+    title: text("Soporte bancario", "Banking support"),
+    description: text(
+      "Frentes de cajeros, mamparas y revestimientos para sucursales y puntos de atención bancaria.",
+      "ATM fronts, privacy panels and cladding for bank branches and service points."
+    ),
+    meta: [
+      text("ATM", "ATM"),
+      text("Sucursales", "Branches"),
+      text("Mobiliario", "Fixtures")
+    ],
+    images: [
+      "assets/img/dp-industria-publicitaria/soporte-bancario-01.webp",
+      "assets/img/dp-industria-publicitaria/soporte-bancario-02.webp"
+    ]
+  },
+  {
+    slug: "tecnologia-equipamiento",
+    title: text("Tecnología y equipamiento", "Technology and equipment"),
+    description: text(
+      "Equipamiento propio de corte y grabado láser para producir piezas con precisión y en plazos cortos.",
+      "In-house laser cutting and engraving equipment to produce precise parts on short lead times."
+    ),
+    meta: [
+      text("Láser", "Laser"),
+      text("Precisión", "Precision"),
+      text("Producción propia", "In-house production")
+    ],
+    images: [
+      "assets/img/dp-industria-publicitaria/tecnologia-equipamiento-01.webp",
+      "assets/img/dp-industria-publicitaria/tecnologia-equipamiento-02.webp",
+      "assets/img/dp-industria-publicitaria/tecnologia-equipamiento-03.webp"
     ]
   }
 ];
