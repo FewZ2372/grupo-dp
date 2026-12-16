@@ -1770,6 +1770,11 @@ p {
   color: rgba(227, 234, 239, 0.7);
 }
 
+.site-footer p {
+  max-width: 30ch;
+  color: rgba(227, 234, 239, 0.62);
+}
+
 .footer-links a:hover {
   color: var(--green);
 }
